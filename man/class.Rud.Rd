@@ -55,7 +55,7 @@ Must give only ability and se, rdm, or quadrature. If ability and se are given, 
 %%  ~Describe the value returned
 %%  If it is a LIST, use
 \item{Marginal}{A matrix with two columns of marginal accuracy and consistency per cut score and/or simultaneous}
-\item{Conditional}{A list of two matrixes, one for conditional accuracy and  one for conditional consistency. Each matrix has one row per subject (or quadrature point).}
+\item{Conditional}{A list of two matrices, one for conditional accuracy and  one for conditional consistency. Each matrix has one row per subject (or quadrature point).}
 %% ...
 }
 \references{

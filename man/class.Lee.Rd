@@ -41,7 +41,7 @@ A list containing 1) The quadrature points and 2) Their corresponding weights
 }
 
 \item{D}{
-Scaling constant for IRT parameters, defaults to 1.7, alternatively often set to 1.
+Logistic scaling constant for IRT parameters (default 1.7; often set to 1). Use the same scaling convention as the model that supplied the item parameters.
 }
  
 }
@@ -53,12 +53,12 @@ Scaling constant for IRT parameters, defaults to 1.7, alternatively often set to
 %%  ~Describe the value returned
 %%  If it is a LIST, use
 \item{Marginal}{A matrix with two columns of marginal accuracy and consistency per cut score (and simultaneous if multiple cutscores are given)}
-\item{Conditional}{A list of two matrixes, one for conditional accuracy and  one for conditional consistency. Each matrix has one row per subject (or quadrature point).}
+\item{Conditional}{A list of two matrices, one for conditional accuracy and  one for conditional consistency. Each matrix has one row per subject (or quadrature point).}
 %% ...
 }
 
 \references{
-Lee, W. (2010) Classification consistency and accuracy for complex assessments using item response theory. Journal of Educational Measurement, 47, 1--17.
+Lee, W. (2010) Classification consistency and accuracy for complex assessments using item response theory. Journal of Educational Measurement, 47, 1--17. \doi{10.1111/j.1745-3984.2009.00096.x}
 }
 
 \author{

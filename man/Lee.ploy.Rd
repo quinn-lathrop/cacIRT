@@ -21,7 +21,7 @@ Lee.poly.P(cutscore, Pij, theta)
 %%     ~~Describe \code{cutscore} here~~
 A scalar or vector of cut scores on the True Score scale. If you have cut scores on the theta scale, you can transform them with \code{irf} (See example for \code{irf}). Should not include 0 or the max total score, as the end points are added internally.
 }
-\item{Pij}{An NxMxJ array of probabilities. Each slice of the array represents an item. Within a slice, each row corresponds to the respective element in \code{theta} and each column represents a response category from 0, 1, ..., M. At a minimum, M=1, in which case the array is Nx2xJ and represents the dichotomous item case. 
+\item{Pij}{An NxMxJ array of probabilities. Each slice of the array represents an item. Within a slice, each row corresponds to the respective element in \code{theta} and each column represents a response category from 0, 1, ..., M-1. At a minimum, M=2, in which case the array is Nx2xJ and represents the dichotomous item case. 
 
 }
   \item{theta}{
@@ -48,7 +48,7 @@ The polytomous generalization to \code{class.Lee}. Requires the user build the \
 }
 
 \references{
-Lee, W. (2010) Classification consistency and accuracy for complex assessments using item response theory. Journal of Educational Measurement, 47, 1--17.
+Lee, W. (2010) Classification consistency and accuracy for complex assessments using item response theory. Journal of Educational Measurement, 47, 1--17. \doi{10.1111/j.1745-3984.2009.00096.x}
 }
 
 \author{
