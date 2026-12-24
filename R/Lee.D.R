@@ -12,7 +12,7 @@ function(cutscore, ip, quadrature, D = 1.7){
 							(1 - ip[i,3])/(1 + exp(-D*ip[i, 1] * 
 							(ut-ip[i, 2])))))   
 	
-	rec.mat <- recursive.raw(ip, ut)
+	rec.mat <- recursive.raw(ip, ut, D)
 	
 	esacc <- escon <-matrix(NA,nc,nn, dimnames = list(paste("cut at", round(cutscore,3)), round(ut,3)))
 
