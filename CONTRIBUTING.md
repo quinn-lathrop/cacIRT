@@ -41,3 +41,15 @@ precedence over stylistic preferences.
 - AI-assisted contributions must be reviewed against independent calculations,
   original publications and regression tests. Do not invent reference values
   or treat an AI-generated explanation as evidence.
+
+### Formatting
+
+Use [Air](https://posit-dev.github.io/air/) for consistent formatting:
+
+```sh
+air format R/
+air format R/ --check
+```
+
+The initial format-only pass used Air 0.13.0. Update the formatter
+deliberately rather than mixing tool-default changes with numerical changes.
