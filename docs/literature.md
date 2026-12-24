@@ -14,10 +14,11 @@ GitHub issue or pull request.
 - Lathrop, Q. N. (2014). [R Package cacIRT: Estimation of Classification Accuracy and Consistency Under Item Response Theory](https://doi.org/10.1177/0146621614536465). *Applied Psychological Measurement*, 38(7), 581–582.
 - Lathrop, Q. N. (2015). [Practical Issues in Estimating Classification Accuracy and Consistency with R Package cacIRT](https://doi.org/10.7275/43vm-p442). *Practical Assessment, Research & Evaluation*, 20(18). [Open PDF via ERIC](https://files.eric.ed.gov/fulltext/EJ1076011.pdf).
 - Lathrop, Q. N., & Cheng, Y. (2014). [A Nonparametric Approach to Estimate Classification Accuracy and Consistency](https://doi.org/10.1111/jedm.12048). *Journal of Educational Measurement*, 51(3), 318–334.
-- Lee, W. (2010). Classification consistency and accuracy for complex assessments using item response theory. *Journal of Educational Measurement*, 47, 1–17.
-- Lee, W., Hanson, B. A., & Brennan, R. L. (2002). Estimating consistency and accuracy indices for multiple classifications. *Applied Psychological Measurement*, 26, 412–432.
-- Rudner, L. M. (2001). Computing the expected proportions of misclassified examinees. *Practical Assessment, Research & Evaluation*, 7(14), 1–5.
-- Rudner, L. M. (2005). Expected classification accuracy. *Practical Assessment, Research & Evaluation*, 10(13), 1–4.
+- Lathrop, Q. N., & Cheng, Y. (2013). [Two Approaches to Estimation of Classification Accuracy Rate Under Item Response Theory](https://doi.org/10.1177/0146621612471888). *Applied Psychological Measurement*, 37(3), 226–241.
+- Lee, W. (2010). [Classification consistency and accuracy for complex assessments using item response theory](https://doi.org/10.1111/j.1745-3984.2009.00096.x). *Journal of Educational Measurement*, 47, 1–17.
+- Lee, W., Hanson, B. A., & Brennan, R. L. (2002). [Estimating consistency and accuracy indices for multiple classifications](https://doi.org/10.1177/014662102237797). *Applied Psychological Measurement*, 26, 412–432.
+- Rudner, L. M. (2001). [Computing the expected proportions of misclassified examinees](https://openpublishing.library.umass.edu/pare/article/1389/galley/1340/download/). *Practical Assessment, Research & Evaluation*, 7(14), 1–5.
+- Rudner, L. M. (2005). [Expected classification accuracy](https://openpublishing.library.umass.edu/pare/article/1646/galley/1597/download/). *Practical Assessment, Research & Evaluation*, 10(13), 1–4.
 
 Also see the [NCME software database entry](https://ncme.org/resources/professional-learning/software-database/cacirt/)
 and the [archived CRAN package metadata](https://CRAN.R-project.org/package=cacIRT).

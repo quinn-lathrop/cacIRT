@@ -64,6 +64,17 @@ platforms; resolve real check errors, warnings, notes; ensure tests are part
 of packaged source. Final CRAN-like check and clean source tree. The tests
 must not make internet requests or rely on outside datasets.
 
+### Local validation record (2026-12-24)
+
+R 4.5.0, Debian Linux x86-64: two successful builds and
+`R CMD check --as-cran --no-manual` (Status: OK), all five test scripts
+passed. Remote incoming feasibility was disabled for the local run, and
+the environment could not fetch the CRAN package index. This is not a
+substitute for the full CI matrix or real CRAN incoming checks.
+Confirmed `citation("cacIRT")`, BibTeX export and README quick-start
+calculations with the built candidate. Do not release until the final
+GitHub commit passes CI.
+
 ## 3. Documentation, stewardship and discoverability (first release)
 
 - README: explain purpose, how to install, cut-score scale, P vs D

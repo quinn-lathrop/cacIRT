@@ -6,7 +6,13 @@ Version: 1.5
 Date: 2026-12-24
 Authors@R: person(given = c("Quinn", "N."), family = "Lathrop",
     role = c("aut", "cre"), email = "quinn.lathrop@gmail.com")
-Description: Computes classification accuracy and consistency indices under Item Response Theory. Implements the total score IRT-based methods in Lee, Hanson and Brennan (2002) and Lee (2010), the IRT-based methods in Rudner (2001, 2005), and the total score nonparametric methods in Lathrop and Cheng (2014). For dichotomous and polytomous tests.
+Description: Computes classification accuracy and consistency indices under
+    item response theory. Implements the total score IRT-based methods of
+    Lee, Hanson and Brennan (2002) <doi:10.1177/014662102237797> and
+    Lee (2010) <doi:10.1111/j.1745-3984.2009.00096.x>, the IRT-based methods
+    of Rudner (2001, 2005), and the total score nonparametric methods of
+    Lathrop and Cheng (2014) <doi:10.1111/jedm.12048>. For dichotomous and
+    polytomous tests.
 License: GPL (>= 2)
 NeedsCompilation: no
 URL: https://github.com/quinn-lathrop/cacIRT,
