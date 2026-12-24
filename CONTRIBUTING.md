@@ -1,5 +1,7 @@
 # Contributing to cacIRT
 
+This is a spare-time, community-supported research project. There is no guaranteed response time or release schedule. Contributors and prospective maintainers are welcome; please start with an issue.
+
 This is research software. Numerical behavior and reproducibility take
 precedence over stylistic preferences.
 
