@@ -178,4 +178,6 @@ bibliography, see [literature discovery notes](docs/literature.md).
 
 ## License
 
-GPL (>= 2), as specified in [DESCRIPTION](DESCRIPTION).
+Released under the GNU General Public License, version 2 or (at your option)
+any later version (SPDX: GPL-2.0-or-later), as specified in
+[DESCRIPTION](DESCRIPTION). See [LICENSE](LICENSE) for the GPL version 2 text.
