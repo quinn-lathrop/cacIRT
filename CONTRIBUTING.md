@@ -53,3 +53,7 @@ air format R/ --check
 
 The initial format-only pass used Air 0.13.0. Update the formatter
 deliberately rather than mixing tool-default changes with numerical changes.
+
+## Releases
+
+Maintainers can follow the [CRAN release checklist](docs/releasing.md).
