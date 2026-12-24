@@ -1,0 +1,68 @@
+name: CRAN release candidate
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/CRAN-release.yaml'
+      - '.github/scripts/build-cran.sh'
+
+permissions:
+  contents: read
+
+jobs:
+  build-check:
+    name: Build and check CRAN source
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      _R_CHECK_CRAN_INCOMING_: 'true'
+      _R_CHECK_CRAN_INCOMING_REMOTE_: 'true'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: r-lib/actions/setup-pandoc@v2
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          needs: check
+
+      - name: Install LaTeX and PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            texlive-latex-base texlive-latex-extra texlive-fonts-recommended \
+            texlive-fonts-extra texinfo qpdf tidy
+
+      - name: Build exact source and run full CRAN check
+        run: bash .github/scripts/build-cran.sh "$GITHUB_WORKSPACE" "$RUNNER_TEMP/cran"
+
+      - name: Upload check logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cran-check-logs
+          path: |
+            ${{ runner.temp }}/cran/cacIRT.Rcheck/00check.log
+            ${{ runner.temp }}/cran/cacIRT.Rcheck/00install.out
+            ${{ runner.temp }}/cran/cacIRT.Rcheck/tests/*.Rout*
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Upload candidate tarball and provenance
+        uses: actions/upload-artifact@v7
+        with:
+          name: cran-source-candidate
+          path: |
+            ${{ runner.temp }}/cran/cacIRT_*.tar.gz
+            ${{ runner.temp }}/cran/SHA256SUMS
+            ${{ runner.temp }}/cran/COMMIT_SHA
+            ${{ runner.temp }}/cran/CHECK_STATUS.txt
+          if-no-files-found: error
+          retention-days: 30
