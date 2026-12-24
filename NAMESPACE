@@ -1,6 +1,5 @@
-# Remove the previous line if you edit this file
-importFrom("graphics", "hist")
-importFrom("stats", "bw.nrd", "dnorm", "optimize", "pnorm", "runif",
-           "weighted.mean")
-# Export all names that dont start with a period
-exportPattern("^[^\\.]")
+importFrom(graphics, hist)
+importFrom(stats, bw.nrd, density, dnorm, optimize, pnorm, runif, weighted.mean)
+export(class.Lee, class.Rud, gen.rec.raw, iif, irf, Lee.D, Lee.P,
+       Lee.pnr, Lee.poly.D, Lee.poly.P, MLE, normal.qu, pnr,
+       recursive.raw, Rud.D, Rud.P, SEM, sim, tif)

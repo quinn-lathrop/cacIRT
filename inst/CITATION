@@ -1,0 +1,21 @@
+bibentry(
+  bibtype = "Manual",
+  title = "cacIRT: Classification Accuracy and Consistency under Item Response Theory",
+  author = person("Quinn N.", "Lathrop"),
+  year = substr(meta$Date, 1, 4),
+  note = paste("R package version", meta$Version),
+  doi = "10.32614/CRAN.package.cacIRT",
+  url = "https://CRAN.R-project.org/package=cacIRT"
+)
+
+bibentry(
+  bibtype = "Article",
+  title = "R Package cacIRT: Estimation of Classification Accuracy and Consistency Under Item Response Theory",
+  author = person("Quinn N.", "Lathrop"),
+  journal = "Applied Psychological Measurement",
+  year = "2014",
+  volume = "38",
+  number = "7",
+  pages = "581--582",
+  doi = "10.1177/0146621614536465"
+)

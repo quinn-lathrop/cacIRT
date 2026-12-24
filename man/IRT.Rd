@@ -40,7 +40,7 @@ A Jx3 matrix of item parameters. Columns are discrimination, difficulty, and gue
 The scaling constant for the IRT parameters, defaults to 1.7, alternatively often set to 1.}
 }
 \details{
-\code{iif} gives item information, \code{irf} gives item response function, \code{MLE} returns maximum likelihood estimates of theta (perfect scores get +-4), \code{normal.qu} returns a list length 2 of normal quadrature points and weights, \code{SEM} gives the standard error of measurement at the given ability points, \code{sim} returns simulated response matrix, \code{tif} gives the test information function.
+\code{iif} gives item information (using the corrected three-parameter logistic information formula in version 1.5), \code{irf} gives item response function, \code{MLE} returns maximum likelihood estimates of theta (perfect scores get +-4), \code{normal.qu} returns a list length 2 of normal quadrature points and weights, \code{SEM} gives the standard error of measurement at the given ability points, \code{sim} returns simulated response matrix, \code{tif} gives the test information function.
 }
 
 \references{
@@ -57,10 +57,11 @@ Quinn N. Lathrop
 
 \examples{
 params<-matrix(c(1,1,1,1,-2,1,0,1,0,0,0,0),4,3)
-rdm<-sim(params, rnorm(100))
+set.seed(42)
+rdm <- sim(params, rnorm(100))
 
 theta.hat <- MLE(rdm, params)
-theta.se  <- SEM(rdm, params)
+theta.se  <- SEM(params, theta.hat)
 
 ## transform a cut score of theta = 0 to the expected true score scale
 
