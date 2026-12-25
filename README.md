@@ -113,7 +113,7 @@ publisher, DOI, repository, or public index record, rather than copied PDFs.
 
 Coverage is not exhaustive: citation indexes miss software references.
 The categories distinguish explicit evidence of software use from indirect
-citations and full-text leads. If your work is missing, please submit it.
+citations, mentions, and full-text leads. If your work is missing, please submit it.
 
 ### Primary publications and methodological context
 
@@ -131,10 +131,18 @@ and the [archived CRAN package metadata](https://CRAN.R-project.org/package=cacI
 
 ### Confirmed package use
 
-The public article text or abstract explicitly identifies the software:
+The publication text, thesis, or abstract explicitly identifies use of the software.
+Theses and their subsequent articles are listed separately but may report the same research.
+
+- Narissara Suaklay (นริศรา เสือคล้าย) (2016). [The Efficiency of Classification Indices Estimations Based on Item Response Theory Under Different Conditions](https://doi.org/10.58837/chula.the.2016.202). Doctoral dissertation, Chulalongkorn University. Used cacIRT for Lee's and Rudner's classification indices. [Evidence](https://digiverse.chula.ac.th/Info/item/dc:16509) (p. 94; Appendix B).
+- Serpil Çelikten & Mehtap Çakan (2019). [Investigation of Classification Indices on TIMSS-2015 Mathematic-Subtest Through Bayesian and Nonbayesian Estimation Methods](https://doi.org/10.17522/balikesirnef.566446). Used cacIRT to compute Rudner-based classification accuracy and consistency for TIMSS 2015 mathematics data. [Evidence](https://dergipark.org.tr/tr/download/article-file/748222#page=11) (p. 115).
+- Serpil Çelikten Demirel (2021). [Investigation of Accuracy of Ability Estimations and Classification Indices Under Cumulative, Ideal Point and Mixed Model with Bayesian and Nonbayesian Methods](https://tezara.org/theses/677928). Doctoral dissertation, Gazi University. Used cacIRT for conditional and marginal classification accuracy and consistency based on Rudner's method (pp. 66–67). [University thesis listing](https://gef-egitimbilimleri-olcmedegerlendirme.gazi.edu.tr/view/page/295768/mezunlarimiz).
+- Sébastien Béland & Carl F. Falk (2022). [A Comparison of Modern and Popular Approaches to Calculating Reliability for Dichotomously Scored Items](https://doi.org/10.1177/01466216221084210). Used cacIRT to generate item responses in both simulation studies. [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9118929/).
+- Hyunsuk Han (2022). [The Utility of Receiver Operating Characteristic Curve in Educational Assessment: Performance Prediction](https://doi.org/10.3390/math10091493). Used cacIRT to generate response vectors for ROC simulations. [Evidence](https://www.mdpi.com/2227-7390/10/9/1493).
+- Nurşah Yakut (2022). [Comparison of Classification Accuracy Indices Under the Item Response Theory](https://avesis.gazi.edu.tr/yonetilen-tez/d55b9d11-9a26-4f43-ac6c-bb2b66142788/madde-tepki-kurami-kapsaminda-siniflama-dogrulugu-indekslerinin-karsilastirilmasi). Master's thesis, Gazi University. Used cacIRT to estimate classification accuracy and consistency and associated bias; basis of Yakut & Önen (2025).
 - Oscar González et al. (2022). [How Accurate and Consistent Are Score-Based Assessment Decisions? A Procedure Using the Linear Factor Model](https://doi.org/10.1177/10731911221113568). Used cacIRT with population item parameters as a comparison in a simulation. [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC10807789/).
 - Elif Kaya et al. (2022). [IRT-based classification analysis of an English language reading proficiency subtest](https://doi.org/10.1177/02655322211068847). Used the package to calculate classification accuracy and consistency in the reading subtest analysis. [Evidence](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/27255/Kaya_2022_LT_IRT_based_classification_AAM.pdf?sequence=1).
-- Nurşah Yakut & Emine Önen (2025). [Comparison of Classification Accuracy and Consistency Indices Under the Item Response Theory](https://doi.org/10.5281/zenodo.15075438). The abstract explicitly identifies cacIRT as a tool used for its simulated classification-index comparisons. [Evidence](https://dergipark.org.tr/en/pub/ijesp/article/1665304).
+- Nurşah Yakut & Emine Önen (2025). [Comparison of Classification Accuracy and Consistency Indices Under the Item Response Theory](https://doi.org/10.5281/zenodo.15075438). Used cacIRT for simulated classification-index comparisons; based on Yakut's 2022 master's thesis. [Evidence](https://dergipark.org.tr/en/pub/ijesp/article/1665304).
 
 ### Indexed citations to cacIRT or its software papers
 
@@ -160,18 +168,15 @@ the R package has not been independently confirmed.
 - Ayşenur ERDEMİR et al. (2026). [An Application of the Response Vector for Mastery Method of Standard Setting in Comparison with the Extended-Angoff and Cluster Analysis Methods](https://doi.org/10.21031/epod.1759258). *2014 software article citation.*
 - 少杰 王 (2026). [The Effect of Outlying Common Items on Test Equating: A Perspective on Accuracy and Equity](https://doi.org/10.12677/ap.2026.167353). *2014 software article citation.*
 
-### Additional full-text search leads (verification pending)
+### Verified mentions (not confirmed software use)
 
-These records were returned by an exact package-name full-text index search.
-They are leads for review, not a claim that each paper cites or uses cacIRT.
+- Ângela Tavares Paes et al. (2025). [Assessing the Quality of Examination Questions in Medical Education: A Classical Test and Item Response Theory Approach in a Morphology Course](https://doi.org/10.4236/ce.2025.166058). Section 4.2 lists cacIRT among available R packages but identifies `mirt` as the software used in the study. [Evidence](https://www.scirp.net/journal/paperinformation?paperid=143673).
 
-- นริศรา เสือคล้าย (2016). [ประสิทธิภาพของการประมาณค่าดัชนีการจำแนกประเภทตามทฤษฎีการตอบสนองข้อสอบภายใต้เงื่อนไขที่แตกต่างกัน](https://doi.org/10.58837/chula.the.2016.202). [Index record](https://openalex.org/W4386373287).
-- Serpil Çelikten et al. (2019). [BAYESIAN VE NONBAYESIAN KESTİRİM YÖNTEMLERİNE DAYALI OLARAK SINIFLAMA İNDEKSLERİNİN TIMSS-2015 MATEMATİK TESTİ ÜZERİNDE İNCELENMESİ](https://doi.org/10.17522/balikesirnef.566446). [Index record](https://openalex.org/W2956012335).
-- SERPİL ÇELİKTEN DEMİREL (2021). [KÜMÜLATİF, İDEAL NOKTA VE KARMA MODELLER ALTINDA BAYESIAN VE NONBAYESIAN YÖNTEMLER İLE YETENEK KESTİRİMLERİNİN DOĞRULUĞUNUN VE SINIFLAMA İNDEKSLERİNİN İNCELENMESİ](https://avesis.gazi.edu.tr/advisingTheses/details/ed9527c9-906d-4188-819f-a297282b8ede/oai). [Index record](https://openalex.org/W7241472118).
-- Sébastien Béland et al. (2022). [A Comparison of Modern and Popular Approaches to Calculating Reliability for Dichotomously Scored Items](https://doi.org/10.1177/01466216221084210). [Index record](https://openalex.org/W4223957752).
-- Nurşah Yakut (2022). [Madde Tepki Kuramı Kapsamında Sınıflama Doğruluğu İndekslerinin Karşılaştırılması](https://avesis.gazi.edu.tr/advisingTheses/details/d55b9d11-9a26-4f43-ac6c-bb2b66142788/oai). [Index record](https://openalex.org/W7241683519).
-- Hyunsuk Han (2022). [The Utility of Receiver Operating Characteristic Curve in Educational Assessment: Performance Prediction](https://doi.org/10.3390/math10091493). [Index record](https://openalex.org/W4225257009).
-- Ângela Tavares Paes et al. (2025). [Assessing the Quality of Examination Questions in Medical Education: A Classical Test and Item Response Theory Approach in a Morphology Course](https://doi.org/10.4236/ce.2025.166058). [Index record](https://openalex.org/W4411842804).
+### Additional full-text search leads
+
+All seven leads identified on 2026-12-24 have been reviewed and classified
+as confirmed use or a verified mention. No full-text leads from that search
+remain pending; the indexed citation records above have not been re-audited.
 
 For the discovery methodology and instructions for maintaining this
 bibliography, see [literature discovery notes](docs/literature.md).
