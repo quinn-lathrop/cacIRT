@@ -1,20 +1,16 @@
 ---
 name: Bug report
-about: Report a reproducible numerical or software issue
+about: Report a problem with cacIRT
 title: ""
 labels: ""
 assignees: ""
 ---
 
-**Version information:** R version, cacIRT version, operating system.
+**R and cacIRT versions:**
 
-**Minimal reproducible example:** Use simulated or public data only. Include
-the item model, scaling constant, cut-score scale, and data dimensions.
+**What happened?**
 
-**Observed behavior:** What happened?
+**What did you expect?**
 
-**Expected behavior:** What should happen? If possible, include a formula,
-publication, or independent reference implementation.
-
-**Additional context:** Does this affect existing research results or only an
-edge case?
+**Reproducible example:** Use synthetic or public data. Include the item model,
+scaling constant and cut-score scale if relevant.

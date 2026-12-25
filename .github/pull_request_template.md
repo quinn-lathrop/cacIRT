@@ -1,11 +1,6 @@
-## Summary
+## Changes
 
-## Numerical or API impact
+## Tests
 
-## Validation
-- [ ] Regression test added for a behavioral correction.
-- [ ] Unaffected legacy behavior remains compatible.
-- [ ] R CMD check run; notes explained.
-- [ ] Documentation and NEWS updated if appropriate.
-
-## Remaining limitations
+For numerical fixes, include a regression test and explain the expected result.
+Note any compatibility or output changes. Update NEWS and help if relevant.
